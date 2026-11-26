@@ -26,6 +26,7 @@
 
         drawio
         libreoffice
+        vesktop
         thunderbird
         obsidian
         darktable
