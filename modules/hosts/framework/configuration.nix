@@ -54,6 +54,8 @@
         "127.0.0.1" = [
           "chatgpt.com"
           "www.chatgpt.com"
+          # "www.youtube.com"
+          # "youtube.com"
         ];
       };
     };

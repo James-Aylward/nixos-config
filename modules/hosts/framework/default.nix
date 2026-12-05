@@ -18,7 +18,7 @@
       self.nixosModules.nixDev
       self.nixosModules.tailscale
       self.nixosModules.tex
-      #self.nixosModules.virtualisation
+      self.nixosModules.virtualisation
       self.nixosModules.vlc
     ];
   };
